@@ -25,7 +25,11 @@ return vols.map(vol => {
 // Les vols au départ d'Oslo allant à Paris et décollant avant 18 heures.
 // Retourne les vols entiers.
 function volsOsloParis() {
-
+return vols.filter(vol =>
+        vol.villeDep === "Oslo" &&
+        vol.villeAr === "Paris" &&
+        vol.heureDep < 18
+    )
 }
 
 
