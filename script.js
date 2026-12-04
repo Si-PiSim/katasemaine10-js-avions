@@ -70,7 +70,15 @@ return vol.heureAr - vol.heureDep
 }
 
 function dureeMoyenneVersParis() {
+const volsParis = vols.filter(vol => vol.villeAr === "Paris")
 
+    let total = 0
+
+    volsParis.forEach(vol => {
+        total += dureeVol(vol)
+    })
+
+    return total / volsParis.length
 }
 
 
