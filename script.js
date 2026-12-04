@@ -58,6 +58,7 @@ function villesDepartPilotesNice() {
 return vols
         .filter(vol => trouverPilote(vol.numPil).adresse === "Nice")
         .map(vol => vol.villeDep)
+
 }
 
 
@@ -65,7 +66,7 @@ return vols
 // a. dureeVol(vol) retourne la durée d'un vol, en heures.
 // b. dureeMoyenneVersParis() retourne le temps moyen d'un vol à destination de Paris.
 function dureeVol(vol) {
-
+return vol.heureAr - vol.heureDep
 }
 
 function dureeMoyenneVersParis() {
